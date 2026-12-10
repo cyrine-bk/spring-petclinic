@@ -31,7 +31,6 @@
     <jacoco.version>0.8.16</jacoco.version>
      <sonar.projectKey>petclinic</sonar.projectKey>
     <sonar.projectName>petclinic</sonar.projectName>
-    <sonar.host.url>http://192.168.33.10:9000</sonar.host.url>
     <sonar.coverage.jacoco.xmlReportPaths>${project.build.directory}/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
     <libsass.version>0.3.4</libsass.version>
     <lifecycle-mapping>1.0.0</lifecycle-mapping>
